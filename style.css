@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+table#classSchedule {
+    width: 80%; /* Adjust width as needed */
+    border-collapse: collapse; /* Collapses borders into a single border */
+    margin: 25px 0;
+    font-size: 0.9em;
+    min-width: 400px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+table#classSchedule thead tr {
+    background-color: #009879;
+    color: #ffffff;
+    text-align: left;
+    font-weight: bold;
+}
+
+table#classSchedule th,
+table#classSchedule td {
+    padding: 12px 15px; /* Adds space within cells */
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+table#classSchedule tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+/* Alternating row colors (zebra striping) */
+table#classSchedule tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+table#classSchedule tbody tr:last-of-type {
+    border-bottom: 2px solid #009879;
+}
+
+/* Hover effect for rows */
+table#classSchedule tbody tr:hover {
+    background-color: #e2e2e2;
+    cursor: pointer;
+}
+
+/* Styling for the lunch break row */
+table#classSchedule tbody tr td[colspan="5"] {
+    text-align: center;
+    font-style: italic;
+    background-color: #ffeb3b;
+    color: #333;
+}
+
